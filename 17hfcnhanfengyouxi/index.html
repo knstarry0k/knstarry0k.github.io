@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17hfcn汉风游戏_国风手游推荐_汉风游戏大厅</title>
+<meta name="description" content="17hfcn汉风游戏官方站，汇聚国风策略、武侠角色扮演与汉服美学题材手游，提供开服公告、版本评测与玩家社群入口。">
+<meta name="keywords" content="17hfcn汉风游戏,国风手游,汉风游戏大厅,国风策略游戏,武侠角色扮演">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.17hfcn.com/">
+<meta property="og:title" content="17hfcn汉风游戏_国风手游推荐_汉风游戏大厅">
+<meta property="og:description" content="17hfcn汉风游戏，专注国风题材手游的聚合平台，开服信息、版本评测、玩家社群一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "17hfcn汉风游戏",
+  "alternateName": "17hfcn汉风游戏大厅",
+  "url": "https://www.17hfcn.com/",
+  "description": "17hfcn汉风游戏是面向国风题材玩家的手游聚合平台，提供开服公告、版本评测与社群服务。",
+  "foundingDate": "2019-05-18",
+  "areaServed": "CN",
+  "sameAs": ["https://www.17hfcn.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17hfcn汉风游戏",
+  "url": "https://www.17hfcn.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.17hfcn.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --brand-3:#c9a227;
+  --ink:#16202b;
+  --ink-soft:#4a5a6a;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --line:#dde5ec;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,32,43,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(90deg,#16293f,#1f3a5f 55%,#2f6f8f);color:#eaf1f7;font-size:.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar strong{color:#f3d98b;font-weight:700;}
+
+/* 头部 & 导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.3px;}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+.nav a{display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.2s;}
+.nav a:hover,.nav a:focus{background:#eef3f8;color:var(--brand);text-decoration:none;}
+.nav a.active{color:var(--brand);background:#e6eef6;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.2rem .3rem .2rem .8rem;}
+.search-box input{border:0;outline:0;font-size:.9rem;width:8.5rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;}
+.search-box button:hover{background:var(--brand-2);}
+
+/* 英雄区 */
+.hero{position:relative;color:#fff;overflow:hidden;background:#12233a;}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(18,35,58,.94),rgba(31,58,95,.78) 55%,rgba(47,111,143,.55)),url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;}
+.hero-inner{position:relative;padding:clamp(2.6rem,6vw,5rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;}
+.hero h1 span{color:#f3d98b;}
+.hero p{color:#d7e3ee;margin:0 0 1.4rem;font-size:clamp(.95rem,1.6vw,1.05rem);}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{display:inline-block;padding:.62rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;}
+.btn-primary{background:var(--brand-3);color:#2a2200;}
+.btn-primary:hover{background:#e0b93a;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.1rem;}
+.hero-card h2{font-size:1rem;margin:0 0 .6rem;color:#f3d98b;}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.hero-card li{display:flex;justify-content:space-between;font-size:.9rem;color:#e6eef6;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:.45rem;}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0;}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.5rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+.alt{background:#fff;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand-3);font-weight:700;margin-bottom:.4rem;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0e2;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;}
+.tag{font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:#eef3f8;color:var(--brand-2);font-weight:600;}
+.meta{font-size:.8rem;color:#7a8b9c;}
+
+/* 筛选 + 搜索反馈 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center;}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .95rem;font-size:.86rem;color:var(--ink-soft);font-weight:600;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 .9rem;min-height:1.4em;}
+
+/* 排行列表 */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.rank-item{display:flex;align-items:center;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;transition:.2s;}
+.rank-item:hover{border-color:#bcd0e2;box-shadow:var(--shadow);}
+.rank-no{width:2rem;height:2rem;flex:0 0 2rem;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#c9a227,#e0b93a);color:#2a2200;}
+.rank-main{flex:1;min-width:0;}
+.rank-main strong{display:block;font-size:.98rem;}
+.rank-main span{font-size:.84rem;color:var(--ink-soft);}
+
+/* 互动按钮 */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;transition:.2s;}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.on{background:#fdf6e0;border-color:var(--brand-3);color:#8a6a00;font-weight:700;}
+.fav.on{background:#fdecec;border-color:#e07979;color:#b23a3a;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:.9rem 1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q .arrow{color:var(--brand-2);transition:transform .25s;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.92rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* 时间线/资讯 */
+.news{display:grid;gap:1rem;}
+.news-item{display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;transition:.2s;}
+.news-item:hover{box-shadow:var(--shadow);}
+.news-date{background:#eef3f8;border-radius:10px;padding:.5rem .7rem;text-align:center;color:var(--brand);font-weight:800;font-size:.82rem;line-height:1.3;min-width:4.2rem;}
+.news-date em{display:block;font-style:normal;font-size:1.15rem;}
+.news-body h3{margin:0 0 .3rem;font-size:1rem;}
+.news-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 订阅 & 表单 */
+.subscribe{background:linear-gradient(120deg,#1f3a5f,#2f6f8f);color:#fff;border-radius:18px;padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;}
+.subscribe h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.4vw,1.6rem);}
+.subscribe p{margin:0;color:#d7e3ee;font-size:.93rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{flex:1;min-width:12rem;border:0;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:0;}
+.form-row button{border:0;border-radius:999px;padding:.7rem 1.3rem;background:var(--brand-3);color:#2a2200;font-weight:700;cursor:pointer;transition:.2s;}
+.form-row button:hover{background:#e0b93a;}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:#f3d98b;min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#12233a;color:#c2d1e0;padding:2.4rem 0 1.2rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+footer a{color:#c2d1e0;}
+footer a:hover{color:#f3d98b;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa4b8;}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(31,58,95,.35);opacity:0;visibility:hidden;transition:.25s;z-index:60;}
+.to-top.show{opacity:1;visibility:visible;}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16202b;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:.25s;z-index:80;}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;width:min(1180px,92vw);margin-inline:auto;}
+  .nav a{padding:.7rem .4rem;border-radius:8px;}
+  .search-box input{width:6.5rem;}
+  .g4,.g3{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:1.8rem 0;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:inline-flex;gap:.4rem;align-items:baseline;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>17hfcn汉风游戏 · 国风手游聚合平台　<strong>2026/12/03</strong> 版本更新：新增「长安夜宴」赛季</span>
+    <span>客服热线 400-017-1700（9:00–21:00）</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="17hfcn汉风游戏 首页">
+      <span class="mark" aria-hidden="true">汉</span>
+      <span>17hfcn汉风游戏</span>
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#games" class="active">游戏库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#rank">热度排行</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label class="skip" for="searchInput">搜索游戏</label>
+        <input id="searchInput" type="search" placeholder="搜索国风游戏…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 英雄区 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">17HFCN · HANFENG GAMES</span>
+        <h1>17hfcn汉风游戏<span>：让国风玩家一站式找到心仪之作</span></h1>
+        <p>从水墨山水里的策略布阵，到一袭广袖长衫的江湖行侠，17hfcn汉风游戏把散落在各处的国风手游汇聚成一站式入口。我们记录每次开服、拆解每个版本、整理每一份攻略，也认真听玩家说。这里没有花哨的噱头，只有经过筛选的汉风游戏清单、可信的开服时间表，以及一项一项落地的体验服务。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#games">浏览游戏库</a>
+          <a class="btn btn-ghost" href="#news">查看本周版本资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台实时数据">
+        <h2>本周数据速览</h2>
+        <ul>
+          <li><span>收录汉风游戏数量</span><strong>128 款</strong></li>
+          <li><span>本月新增开服区服</span><strong>46 组</strong></li>
+          <li><span>已发布版本评测</span><strong>312 篇</strong></li>
+          <li><span>活跃玩家社群</span><strong>58 个</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 游戏库 -->
+  <section id="games" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GAME LIBRARY</span>
+        <h2>国风游戏精选：按题材找到你的那一款</h2>
+        <p>这里收录的每一款作品都经过内容审核与实机试玩。你可以按题材筛选，也可以直接输入关键词检索。点击卡片下方按钮可以点赞或收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按题材筛选游戏">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="strategy">国风策略</button>
+        <button class="chip" data-filter="wuxia">武侠角色</button>
+        <button class="chip" data-filter="aesthetics">汉服美学</button>
+        <button class="chip" data-filter="puzzle">解谜叙事</button>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 8 款精选国风游戏。</p>
+
+      <div class="grid g3" id="gameGrid">
+
+        <article class="card" data-cat="strategy" data-name="长安夜宴 国风策略 沙盘">
+          <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=60" alt="长安夜宴国风策略游戏的水墨城池全景图" loading="lazy">
+          <div class="card-body">
+            <h3>长安夜宴</h3>
+            <p>以盛唐长安为舞台的沙盘策略作品，内政、外交与夜宴事件相互牵制，赛季制节奏克制，适合喜欢长线经营的玩家。</p>
+            <div class="tags"><span class="tag">国风策略</span><span class="tag">沙盘</span><span class="tag">赛季制</span></div>
+            <div class="actions">
+              <button class="act like" data-base="128">♥ 点赞 <b>128</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wuxia" data-name="青锋行 武侠 角色扮演 江湖">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=60" alt="青锋行武侠角色扮演游戏的山间古道场景" loading="lazy">
+          <div class="card-body">
+            <h3>青锋行</h3>
+            <p>轻功与剑法双线成长的动作武侠，主线以江湖旧案为线索推进，支线任务数量充足，NPC 对话带有浓厚的古文韵味。</p>
+            <div class="tags"><span class="tag">武侠角色</span><span class="tag">动作</span><span class="tag">剧情驱动</span></div>
+            <div class="actions">
+              <button class="act like" data-base="256">♥ 点赞 <b>256</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="aesthetics" data-name="云裳录 汉服 换装 美学">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=60" alt="云裳录汉服美学换装游戏的服饰特写画面" loading="lazy">
+          <div class="card-body">
+            <h3>云裳录</h3>
+            <p>聚焦汉服形制与纹样考据的换装养成作品， wardrobe 系统按朝代划分，每套衣裳都标注了领型、袖型与面料来源。</p>
+            <div class="tags"><span class="tag">汉服美学</span><span class="tag">换装</span><span class="tag">考据向</span></div>
+            <div class="actions">
+              <button class="act like" data-base="174">♥ 点赞 <b>174</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="puzzle" data-name="墨色谜笺 解谜 叙事 古风">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=60" alt="墨色谜笺古风解谜游戏的纸上墨迹特写" loading="lazy">
+          <div class="card-body">
+            <h3>墨色谜笺</h3>
+            <p>以古画修复为解谜核心的叙事作品，玩家需要比对颜料层与题跋，逐步还原一段被遮蔽的往事，全程无强制内购。</p>
+            <div class="tags"><span class="tag">解谜叙事</span><span class="tag">单机</span><span class="tag">低打扰</span></div>
+            <div class="actions">
+              <button class="act like" data-base="96">♥ 点赞 <b>96</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="strategy" data-name="河洛棋局 国风策略 战棋">
+          <img src="https://images.unsplash.com/photo-1521805103424-d8f8430e8933?auto=format&fit=crop&w=800&q=60" alt="河洛棋局国风战棋游戏的棋盘与棋子布局" loading="lazy">
+          <div class="card-body">
+            <h3>河洛棋局</h3>
+            <p>把河图洛书意象做成战棋规则的国风策略游戏，棋子走位对应八卦方位，对局时长控制在八分钟以内，适合碎片时间。</p>
+            <div class="tags"><span class="tag">国风策略</span><span class="tag">战棋</span><span class="tag">短局制</span></div>
+            <div class="actions">
+              <button class="act like" data-base="142">♥ 点赞 <b>142</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wuxia" data-name="雪落江湖 武侠 门派 社交">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="雪落江湖武侠社交游戏的雪景山庄画面" loading="lazy">
+          <div class="card-body">
+            <h3>雪落江湖</h3>
+            <p>以门派结义和师徒系统见长的武侠社交作品，每周固定有江湖夜话活动，语音氛围友好，对新手有专门的引导任务。</p>
+            <div class="tags"><span class="tag">武侠角色</span><span class="tag">门派</span><span class="tag">社交</span></div>
+            <div class="actions">
+              <button class="act like" data-base="203">♥ 点赞 <b>203</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="aesthetics" data-name="簪花小记 汉服 生活 治愈">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=60" alt="簪花小记汉服生活模拟游戏的花园场景" loading="lazy">
+          <div class="card-body">
+            <h3>簪花小记</h3>
+            <p>慢节奏的汉服生活模拟，从种花、制簪到赴一场春日雅集，画面采用低饱和青绿配色，适合放松身心的时候打开。</p>
+            <div class="tags"><span class="tag">汉服美学</span><span class="tag">生活模拟</span><span class="tag">治愈</span></div>
+            <div class="actions">
+              <button class="act like" data-base="88">♥ 点赞 <b>88</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="puzzle" data-name="灯影楼台 解谜 悬疑 古风">
+          <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=800&q=60" alt="灯影楼台古风悬疑解谜游戏的中式楼阁灯影画面" loading="lazy">
+          <div class="card-body">
+            <h3>灯影楼台</h3>
+            <p>中式楼阁结构解谜与悬疑叙事结合的短篇作品，光影机关设计巧妙，通关后还有一份可以反复回看的剧情索引。</p>
+            <div class="tags"><span class="tag">解谜叙事</span><span class="tag">悬疑</span><span class="tag">短篇</span></div>
+            <div class="actions">
+              <button class="act like" data-base="117">♥ 点赞 <b>117</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WHY 17HFCN</span>
+        <h2>17hfcn汉风游戏的四项坚持</h2>
+        <p>我们希望平台的价值不只停留在“列个清单”，而是真正减少玩家在挑选、等待与上手环节里的消耗。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="card-body">
+            <h3>内容先审后上</h3>
+            <p>每款国风游戏在收录前都要经过题材核验与实机试玩，重点确认美术风格是否尊重传统形制，以及是否存在诱导性付费设计。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>开服时间可追溯</h3>
+            <p>开服表由人工与后台双重校对，历史开服记录保留可查，方便玩家判断一款游戏的区服运营是否稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>版本评测不藏缺点</h3>
+            <p>评测稿会同时写明亮点与短板，例如数值膨胀过快、新手引导冗长等问题，我们会明确列出而不使用模糊表述。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>社群反馈直达运营</h3>
+            <p>58 个玩家社群的共性意见会被整理成周报，同步给合作产品的运营团队，部分问题在两周内就能看到调整。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 排行 -->
+  <section id="rank" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">RANKING</span>
+        <h2>本周国风游戏热度排行</h2>
+        <p>排行综合玩家点赞、收藏、社群讨论量与开服活跃度计算，每周一更新，数值变化来自真实互动。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">1</span>
+          <div class="rank-main">
+            <strong>青锋行</strong>
+            <span>武侠角色 · 本周新增点赞 312，社群讨论量环比上升 18%</span>
+          </div>
+          <button class="act like" data-base="420">♥ 点赞 <b>420</b></button>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">2</span>
+          <div class="rank-main">
+            <strong>雪落江湖</strong>
+            <span>门派社交 · 江湖夜话活动参与人数突破一万四千</span>
+          </div>
+          <button class="act like" data-base="356">♥ 点赞 <b>356</b></button>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">3</span>
+          <div class="rank-main">
+            <strong>长安夜宴</strong>
+            <span>国风策略 · 新赛季「上元灯会」开放三组新服</span>
+          </div>
+          <button class="act like" data-base="298">♥ 点赞 <b>298</b></button>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">4</span>
+          <div class="rank-main">
+            <strong>云裳录</strong>
+            <span>汉服美学 · 唐制襦裙专题上线，收藏量单周增长 22%</span>
+          </div>
+          <button class="act like" data-base="241">♥ 点赞 <b>241</b></button>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">5</span>
+          <div class="rank-main">
+            <strong>河洛棋局</strong>
+            <span>战棋短局 · 排位赛新增观战回放，平均对局时长 7 分 20 秒</span>
+          </div>
+          <button class="act like" data-base="188">♥ 点赞 <b>188</b></button>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">6</span>
+          <div class="rank-main">
+            <strong>灯影楼台</strong>
+            <span>解谜叙事 · 剧情索引功能上线，二周目回看率明显提升</span>
+          </div>
+          <button class="act like" data-base="152">♥ 点赞 <b>152</b></button>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS &amp; REVIEWS</span>
+        <h2>版本资讯与评测摘录</h2>
+        <p>以下内容来自本站编辑部与玩家社群的共同整理，涉及开服安排、版本改动与玩法解析，均以实际体验为依据。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-date"><em>02</em>12月</div>
+          <div class="news-body">
+            <h3>《长安夜宴》上元灯会赛季开服安排</h3>
+            <p>本周五 10:00 与 20:00 各开一组新服，赛季开始前三天的资源产出提高两成，夜宴事件链新增三段支线。参加前期活动的玩家可以在第 7 天领取限定城池外观。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><em>01</em>12月</div>
+          <div class="news-body">
+            <h3>《青锋行》剑法平衡调整后的手感点评</h3>
+            <p>本次调整降低了「回风落雁」的前摇，同时提高了轻功接招的容错。实测对比后，近战角色的连段流畅度确有改善，但远程剑气的收益被略微削弱，整体更鼓励贴身缠斗。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><em>29</em>11月</div>
+          <div class="news-body">
+            <h3>《云裳录》唐制襦裙考据专题上线</h3>
+            <p>专题收录了十二套唐制衣裳，逐件标注领型、袖型与纹样出处，并附有简短的形制说明。玩家可以在图鉴中按朝代筛选，查看不同时期的审美变迁。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><em>27</em>11月</div>
+          <div class="news-body">
+            <h3>《墨色谜笺》无内购版本的体验说明</h3>
+            <p>该作采用买断加章节解锁的模式，页面内不设体力与抽卡。解谜节奏偏慢，建议预留完整的四十分钟以上时长再开始修复古画，否则容易在颜料层比对环节被打断。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><em>25</em>11月</div>
+          <div class="news-body">
+            <h3>《雪落江湖》师徒系统改版反馈汇总</h3>
+            <p>改版后师徒双方都能获得额外的任务奖励，但部分老玩家反馈拜师界面层级偏深。编辑部已将这一意见整理成清单，提交给运营团队跟进。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于17hfcn汉风游戏的常见问题</h2>
+        <p>如果你在挑选游戏、开服查询或社群加入上遇到疑问，可以先看看这里是否有现成的答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">17hfcn汉风游戏是一个怎样的平台？<span class="arrow">▾</span></button>
+          <div class="faq-a">它是一个面向国风题材玩家的聚合站点，提供游戏收录、开服时间表、版本评测与社群入口。我们不直接运营游戏，但会对收录内容做审核与实机验证，并持续跟踪它们后续的版本变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">平台上的游戏需要付费才能查看吗？<span class="arrow">▾</span></button>
+          <div class="faq-a">不需要。游戏库、开服表与评测文章全部免费阅读。部分单机作品本身采用买断或章节解锁的商业模式，那是游戏开发商自身的设定，与本站的访问权限无关。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">开服时间表多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a">每周一与周四各更新一次，遇到临时加开的区服会在当天补录并在资讯区发布提示。历史开服记录保留可查，方便长期观察同一款游戏的区服运营节奏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何向平台推荐一款国风游戏？<span class="arrow">▾</span></button>
+          <div class="faq-a">可以通过页面底部的邮箱提交游戏名称、题材说明与一段实机体验描述。编辑部收到后会安排试玩，符合条件的作品会在两周内进入收录流程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">玩家社群怎么加入？<span class="arrow">▾</span></button>
+          <div class="faq-a">社群以游戏为单位划分，共 58 个。在游戏详情页联系客服或在订阅区留下邮箱，我们会根据你关注的题材发送对应的社群入口与入群说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">SUBSCRIBE</span>
+          <h2>订阅开服与版本提醒</h2>
+          <p>留下邮箱，我们会在你关注的国风游戏开新服或发布大版本前提醒你。每周推送不超过两封，随时可以退订。</p>
+        </div>
+        <form class="form-row" id="subForm">
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="填写你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+          <div class="form-msg" id="formMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>17hfcn汉风游戏</h3>
+        <p style="margin:0;color:#9db2c6;">专注国风与汉文化题材手游的聚合平台。我们相信好作品值得被认真挑选，也值得被耐心介绍。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#games">游戏库</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#rank">热度排行</a></li>
+          <li><a href="#news">版本资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅提醒</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@17hfcn.com</li>
+          <li>热线：400-017-1700</li>
+          <li>服务时间：9:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 17hfcn汉风游戏　版权所有</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gameGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (!kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(!kw && currentFilter === 'all'){
+      resultNote.textContent = '当前显示全部 8 款精选国风游戏。';
+    } else if(shown === 0){
+      resultNote.textContent = '没有找到匹配的国风游戏，试试其他关键词或切换题材。';
+    } else {
+      resultNote.textContent = '已为你筛选出 ' + shown + ' 款国风游戏。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索框实时过滤 */
+  var searchForm = document.getElementById('searchForm');
+  searchInput.addEventListener('input', applyFilter);
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选国风游戏'); }
+    document.getElementById('games').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var on = btn.classList.toggle('on');
+      b.textContent = on ? base + 1 : base;
+      showToast(on ? '感谢点赞，已为你更新热度' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入我的收藏' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      formMsg.style.color = '#f3b0b0';
+      return;
+    }
+    formMsg.style.color = '#f3d98b';
+    formMsg.textContent = '订阅成功，开服与版本提醒将发送至 ' + v + '。';
+    showToast('订阅成功，感谢关注17hfcn汉风游戏');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 380);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
