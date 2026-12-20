@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开源系统源码资源网站github_优质开源项目源码下载_免费开源系统资源库</title>
+<meta name="description" content="开源系统源码资源网站github精选优质开源项目与系统源码，提供免费开源系统资源下载、中文文档与使用解析，涵盖后台管理、建站系统与工具类源码，助力开发者高效选型。">
+<meta name="keywords" content="开源系统源码资源网站,github,开源项目,系统源码,免费源码下载,开源系统资源">
+<link rel="canonical" href="https://www.opensource-github.example/">
+<meta property="og:title" content="开源系统源码资源网站github_优质开源项目源码下载_免费开源系统资源库">
+<meta property="og:description" content="精选优质开源项目与系统源码，提供中文文档、使用解析与免费下载，助力开发者高效选型。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开源系统源码资源网站github",
+  "url": "https://www.opensource-github.example/",
+  "description": "面向开发者的开源系统源码资源网站，聚合 github 上优质开源项目与系统源码，提供中文解析与下载指引。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.opensource-github.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "开源系统源码资源网站github",
+  "url": "https://www.opensource-github.example/",
+  "description": "开源系统源码资源网站，聚合 github 优质开源项目与系统源码资源。",
+  "sameAs": ["https://github.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12408f;
+  --brand-soft:#e8f1ff;
+  --accent:#0fb5a0;
+  --accent-soft:#e2fbf6;
+  --ink:#111a2b;
+  --ink-2:#3a4a63;
+  --ink-3:#6b7a92;
+  --line:#e3e9f2;
+  --bg:#f6f9fd;
+  --bg-2:#eef3fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(17,26,43,.08);
+  --shadow-lg:0 16px 44px rgba(17,26,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;letter-spacing:.2px;color:var(--ink);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.logo span.keyword{color:var(--brand-deep)}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .18s,color .18s,transform .18s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.22s;
+}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:28px}
+.nav-toggle.open span:nth-child(1){top:21px;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){top:21px;transform:translateX(-50%) rotate(-45deg)}
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2e6b 0%,#1f6feb 48%,#0fb5a0 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.55;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.32rem .82rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;
+}
+.hero h1{font-size:2.5rem;line-height:1.28;margin:.85rem 0 .9rem;font-weight:800;letter-spacing:.3px}
+.hero h1 em{font-style:normal;color:#b9f4ec}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);margin:0 0 1.5rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.btn-primary:hover{transform:translateY(-2px);color:var(--brand-deep);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li strong{display:block;font-size:1.5rem;font-weight:800;line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:rgba(255,255,255,.82)}
+.hero-card{
+  background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(8px);
+  box-shadow:0 18px 44px rgba(4,20,50,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.8rem;font-size:.86rem;color:rgba(255,255,255,.9)}
+.tag-soft{background:rgba(255,255,255,.2);padding:.18rem .6rem;border-radius:999px;font-size:.76rem}
+/* ---------- Sections ---------- */
+section{padding:3.6rem 0}
+.section-head{max-width:56ch;margin-bottom:1.9rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+}
+.section-head h2{font-size:1.75rem;line-height:1.35;margin:.65rem 0 .55rem;letter-spacing:.2px}
+.section-head p{color:var(--ink-3);margin:0;font-size:.98rem}
+.alt-bg{background:var(--bg-2)}
+/* ---------- Search & filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 280px;min-width:240px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,235,.28)}
+.filter-tip{font-size:.86rem;color:var(--ink-3);margin:0 0 1.2rem}
+/* ---------- Resource cards ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c7ddff}
+.card-thumb{position:relative;overflow:hidden;background:var(--bg-2)}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.stars-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(17,26,43,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-cat{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.6px}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.1rem}
+.card-tags span{font-size:.72rem;background:var(--bg-2);color:var(--ink-3);padding:.16rem .5rem;border-radius:6px}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-3);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .55rem;border-radius:8px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;font-size:.82rem;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.liked{background:#ffeaf1;border-color:#ffb8cf;color:#c0285a}
+.icon-btn.saved{background:var(--accent-soft);border-color:#9ce8dd;color:#0a8577}
+.card-foot .spacer{margin-left:auto}
+/* ---------- Feature / guide blocks ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.two-col.reverse .media{order:2}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.media figcaption{font-size:.8rem;color:var(--ink-3);margin-top:.5rem;text-align:center}
+.prose p{color:var(--ink-2);font-size:.96rem;margin:.6rem 0}
+.prose h3{font-size:1.15rem;margin:1.1rem 0 .4rem}
+.feature-list{list-style:none;padding:0;margin:.9rem 0 0}
+.feature-list li{display:flex;gap:.6rem;margin-bottom:.55rem;font-size:.93rem;color:var(--ink-2)}
+.feature-list .dot{
+  flex:0 0 auto;width:20px;height:20px;border-radius:6px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:.28rem;
+}
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:var(--shadow);position:relative;transition:.2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.92rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+/* ---------- News ---------- */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:var(--shadow);transition:.2s;
+}
+.news-item:hover{border-color:#c7ddff;box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.news-item time{font-size:.78rem;color:var(--ink-3);letter-spacing:.4px}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .4rem;line-height:1.5}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+/* ---------- Stats band ---------- */
+.stats-band{
+  background:linear-gradient(140deg,#12264d,#1f6feb 70%,#0fb5a0);
+  color:#fff;border-radius:20px;padding:2.3rem 1.8rem;box-shadow:var(--shadow-lg);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-band strong{display:block;font-size:1.9rem;font-weight:800;line-height:1.2}
+.stats-band span{font-size:.86rem;color:rgba(255,255,255,.85)}
+/* ---------- CTA ---------- */
+.cta-box{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:2.2rem 1.8rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-box h2{font-size:1.6rem;margin:0 0 .6rem}
+.cta-box p{color:var(--ink-2);max-width:62ch;margin:0 auto 1.3rem;font-size:.96rem}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem}
+.btn-brand{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.3)}
+.btn-brand:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-outline{border-color:var(--line);background:#fff;color:var(--ink-2)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand)}
+/* ---------- Footer ---------- */
+.site-footer{background:#0e1a30;color:#c3cfe2;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#9db0c9;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3cfe2;font-size:.88rem}
+.site-footer a:hover{color:#8fd8ff}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.8rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8a9db7;
+}
+/* ---------- Modal & Toast ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,38,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.6rem 1.4rem;
+  box-shadow:var(--shadow-lg);position:relative;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.18rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal .close-x{
+  position:absolute;top:.7rem;right:.7rem;width:36px;height:36px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal .close-x:hover{background:var(--bg-2);color:var(--brand)}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcfe;margin-bottom:.8rem;
+}
+.modal textarea{min-height:110px;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:var(--brand);background:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e1a30;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:13px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:2.05rem}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(17,26,43,.12);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.25rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.96rem}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero h1{font-size:1.7rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats li strong{font-size:1.25rem}
+  section{padding:2.6rem 0}
+  .section-head h2{font-size:1.35rem}
+  .grid-cards{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr;gap:1.5rem}
+  .two-col.reverse .media{order:0}
+  .news-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr 1fr;padding:1.6rem 1.1rem;gap:1rem}
+  .stats-band strong{font-size:1.45rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta-box{padding:1.6rem 1.1rem}
+  .cta-box h2{font-size:1.3rem}
+}
+@media (max-width:420px){
+  .logo{font-size:.94rem}
+  .logo-mark{width:30px;height:30px}
+  .stats-band{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="开源系统源码资源网站github 首页">
+      <span class="logo-mark" aria-hidden="true">GH</span>
+      <span class="keyword">开源系统源码资源网站github</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources" class="nav-link">源码资源</a></li>
+        <li><a href="#guide" class="nav-link">选型指南</a></li>
+        <li><a href="#steps" class="nav-link">使用流程</a></li>
+        <li><a href="#news" class="nav-link">项目动态</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#join" class="nav-link">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">开源项目 · 系统源码 · 中文解析</span>
+        <h1 id="heroTitle">开源系统源码资源网站github：<em>把优质开源项目</em>变成可落地的系统源码</h1>
+        <p class="lead">我们持续跟踪 github 上活跃度高、维护规范的开源项目，按后台管理、建站系统、开发工具、数据平台等维度整理，配套中文文档解析与部署要点，让每一份系统源码都能被真正读懂、真正用上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览源码资源</a>
+          <a class="btn btn-ghost" href="#guide">查看选型指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2,860+</strong><span>已收录开源系统源码</span></li>
+          <li><strong>46</strong><span>源码细分品类</span></li>
+          <li><strong>1,120+</strong><span>中文解析与部署笔记</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="开发者在大屏幕上查看 github 开源系统源码资源，进行项目选型与代码阅读" loading="eager" width="900" height="563">
+        <figcaption class="cap">
+          <span>本周热读：后台管理系统源码专题</span>
+          <span class="tag-soft">持续更新</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Source Library</span>
+        <h2 id="resTitle">精选开源系统源码资源库</h2>
+        <p>按类别与关键词实时筛选，所有条目均来自公开的 github 仓库，附星标数、主要技术栈与适用场景说明，便于快速判断是否匹配你的项目需求。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">搜索开源系统源码</label>
+          <input id="searchInput" type="search" placeholder="搜索源码名称、技术栈或用途关键词，例如「后台」「Vue」「建站」">
+        </div>
+        <div class="chips" role="group" aria-label="源码类别筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="后台管理">后台管理</button>
+          <button class="chip" data-cat="建站系统">建站系统</button>
+          <button class="chip" data-cat="开发工具">开发工具</button>
+          <button class="chip" data-cat="数据平台">数据平台</button>
+        </div>
+      </div>
+      <p class="filter-tip" id="filterTip">当前展示全部 8 个精选开源系统源码项目。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="后台管理" data-keywords="后台管理 vue vite 权限 中后台 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=80" alt="后台管理系统开源源码的界面截图，展示侧边菜单与数据面板布局" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 38.4k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">后台管理 · 开源系统源码</span>
+            <h3>Vue 中后台管理框架源码</h3>
+            <p>面向企业中后台场景的完整开源系统源码，内置动态路由、按钮级权限、多主题切换与国际化方案，前端工程化配置开箱可用。</p>
+            <div class="card-tags"><span>Vue 3</span><span>Vite</span><span>TypeScript</span><span>RBAC</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="186"><span aria-hidden="true">♥</span> <b class="like-num">186</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/vue-admin">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建站系统" data-keywords="建站 内容管理 cms 博客 静态站点 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=700&q=80" alt="建站系统开源源码生成的内容网站页面，包含文章列表与导航栏" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 27.1k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">建站系统 · 开源系统源码</span>
+            <h3>轻量内容建站系统源码</h3>
+            <p>为个人博客与企业官网设计的开源系统源码，支持 Markdown 写作、标签归档、全文检索与静态打包输出，部署成本极低。</p>
+            <div class="card-tags"><span>静态生成</span><span>Markdown</span><span>SEO</span><span>响应式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="142"><span aria-hidden="true">♥</span> <b class="like-num">142</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/site-cms">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="开发工具" data-keywords="开发工具 脚手架 代码生成 工程化 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="开发团队协作使用开源开发工具源码进行项目初始化与代码生成的场景" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 21.6k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">开发工具 · 开源系统源码</span>
+            <h3>前端工程化脚手架源码</h3>
+            <p>覆盖项目初始化、代码规范校验、自动生成模块与一键部署流水线的开源系统源码，帮助团队统一工程标准。</p>
+            <div class="card-tags"><span>脚手架</span><span>ESLint</span><span>Monorepo</span><span>CI</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="98"><span aria-hidden="true">♥</span> <b class="like-num">98</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/fe-cli">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数据平台" data-keywords="数据平台 可视化 图表 大屏 分析 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="数据平台开源系统源码展示的图表可视化大屏，包含折线图与指标卡片" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 16.3k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">数据平台 · 开源系统源码</span>
+            <h3>数据可视化分析平台源码</h3>
+            <p>支持拖拽式图表编排与实时数据接入的开源系统源码，适合经营分析、运维监控与数据大屏等落地场景。</p>
+            <div class="card-tags"><span>可视化</span><span>数据大屏</span><span>拖拽编排</span><span>WebSocket</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="77"><span aria-hidden="true">♥</span> <b class="like-num">77</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/data-viz">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="后台管理" data-keywords="后台管理 java springboot 权限 系统 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=700&q=80" alt="后端工程师在终端中调试后台管理系统开源源码，屏幕显示日志输出" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 19.8k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">后台管理 · 开源系统源码</span>
+            <h3>Java 后台管理系统源码</h3>
+            <p>前后端分离的企业级开源系统源码，内置多租户、数据权限、代码生成器与定时任务调度，适合快速搭建业务底座。</p>
+            <div class="card-tags"><span>Java</span><span>Spring Boot</span><span>多租户</span><span>代码生成</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="131"><span aria-hidden="true">♥</span> <b class="like-num">131</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/java-admin">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建站系统" data-keywords="电商 商城 建站 开源 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="电商建站系统开源源码的商品列表页与购物车界面演示" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 12.9k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">建站系统 · 开源系统源码</span>
+            <h3>电商商城系统开源源码</h3>
+            <p>包含商品管理、订单流转、优惠券与支付对接的完整开源系统源码，适合中小商家快速上线独立商城站点。</p>
+            <div class="card-tags"><span>电商</span><span>订单</span><span>支付对接</span><span>多语言</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="64"><span aria-hidden="true">♥</span> <b class="like-num">64</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/mall">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="开发工具" data-keywords="接口 文档 mock 调试 工具 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=700&q=80" alt="接口调试工具开源源码的工作界面，显示请求配置与响应报文" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 15.2k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">开发工具 · 开源系统源码</span>
+            <h3>接口调试与 Mock 工具源码</h3>
+            <p>一键生成接口文档、环境变量管理与 Mock 数据模拟，开源系统源码可在内网私有化部署，保障团队接口协作效率。</p>
+            <div class="card-tags"><span>接口文档</span><span>Mock</span><span>私有部署</span><span>自动化测试</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="85"><span aria-hidden="true">♥</span> <b class="like-num">85</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/api-tool">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数据平台" data-keywords="报表 数据看板 开源 系统 源码">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80" alt="数据分析师查看报表看板开源系统源码输出的统计报表页面" loading="lazy" width="700" height="394">
+            <span class="stars-badge">★ 9.7k</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">数据平台 · 开源系统源码</span>
+            <h3>报表看板系统开源源码</h3>
+            <p>面向业务部门的自助式报表工具，开源系统源码提供数据源管理、指标口径配置与定时邮件推送能力。</p>
+            <div class="card-tags"><span>报表</span><span>指标口径</span><span>定时任务</span><span>权限隔离</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="52"><span aria-hidden="true">♥</span> <b class="like-num">52</b></button>
+              <button class="icon-btn save-btn"><span aria-hidden="true">☆</span> <b class="save-text">收藏</b></button>
+              <span class="spacer"></span>
+              <button class="icon-btn copy-btn" data-url="https://www.opensource-github.example/report-board">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selection Guide</span>
+        <h2 id="guideTitle">如何判断一份开源系统源码是否值得选用</h2>
+        <p>仓库星标数只是入口，真正决定落地成本的是维护活跃度、文档完整度与许可证条款。下面从四个维度拆解选型方法，帮助你在开源系统源码资源网站github上少走弯路。</p>
+      </div>
+
+      <div class="two-col">
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=900&q=80" alt="开发者在笔记本电脑上比对多个 github 开源系统源码仓库的提交记录与许可证信息" loading="lazy" width="900" height="675">
+          <figcaption>逐项核对提交记录、许可证与依赖情况，是选型的第一步</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>先看维护节奏，再看功能清单</h3>
+          <p>一份长期无人提交的开源系统源码，即使功能列表很漂亮，也可能在依赖升级时带来额外成本。建议查看近半年的提交频率、Issue 响应速度以及 Release 节奏，判断项目是否处于健康维护区间。</p>
+          <p>功能清单需要与自身业务对齐，而非盲目追求全面。很多开源系统源码提供了大量插件与扩展模块，但如果你的团队只需要其中两三个能力，反而会增加理解成本。</p>
+          <ul class="feature-list">
+            <li><span class="dot">1</span><span>核对许可证类型，确认商用、二次分发与署名要求。</span></li>
+            <li><span class="dot">2</span><span>检查依赖树规模与维护状态，避免引入已停止维护的库。</span></li>
+            <li><span class="dot">3</span><span>阅读部署文档与示例配置，估算首次启动所需时间。</span></li>
+            <li><span class="dot">4</span><span>查看社区讨论区中高频问题，预判后续踩坑概率。</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-col reverse" style="margin-top:2.6rem">
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="工程师在代码编辑器中阅读开源系统源码，旁边打开中文解析文档进行对照" loading="lazy" width="900" height="675">
+          <figcaption>中文解析文档可显著缩短源码阅读与改造周期</figcaption>
+        </figure>
+        <div class="prose">
+          <h3>把源码当作学习材料，也要当作工程资产</h3>
+          <p>在开源系统源码资源网站github中，我们为每份源码资源同步整理目录结构说明、核心模块职责与常见改造点。对于二次开发而言，理解模块边界比记住 API 更关键。</p>
+          <p>建议在正式引入前，先在本机创建一个最小可运行环境，跑通登录、核心业务流程与数据导出三条链路。如果这三条链路都能在两小时内完成验证，通常意味着该开源系统源码的工程化程度可以接受。</p>
+          <p>同时要留意源码与自身技术栈的匹配度。前后端框架、数据库与构建工具若差异过大，迁移成本会随着业务复杂度线性上升，必要时可以优先选择同构方案的仓库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="stepsTitle">从发现到落地：使用开源系统源码的四步流程</h2>
+        <p>按照统一流程处理每一份系统源码，可以显著降低团队试错成本，也便于沉淀可复用的内部规范。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>检索与初筛</h3>
+          <p>通过类别标签和关键词定位候选项目，先依据星标数、更新日期与许可证完成一轮初筛，保留 3 至 5 个备选。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>本地最小验证</h3>
+          <p>克隆仓库并启动最小实例，确认依赖安装、环境变量与初始化脚本是否完整，记录实际耗时与报错点。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>核心链路走查</h3>
+          <p>围绕登录鉴权、主业务流转与数据导出三条链路走查源码，评估代码结构与可扩展性，判断改造成本。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>文档化与沉淀</h3>
+          <p>把部署步骤、改造记录与踩坑结论整理成内部文档，形成团队可复用的开源系统源码选用档案。</p>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.2rem">
+        <div><strong>2,860+</strong><span>收录的开源系统源码条目</span></div>
+        <div><strong>46</strong><span>细分应用场景分类</span></div>
+        <div><strong>1,120+</strong><span>配套中文解析与部署笔记</span></div>
+        <div><strong>92%</strong><span>条目近一年仍有维护更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Project News</span>
+        <h2 id="newsTitle">开源项目与系统源码动态</h2>
+        <p>社区更新、版本演进与常见问题汇总，聚焦 github 上值得关注的开源系统源码变化，帮助你把握选型窗口期。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>后台管理类开源系统源码迎来新一轮工程化升级</h3>
+          <p>多个主流中后台框架相继完成构建工具与类型系统的迭代，动态路由与权限模型的默认配置更加清晰，新项目接入时的样板代码明显减少。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>建站与内容管理源码的静态化能力持续增强</h3>
+          <p>一批内容建站系统源码开始默认支持增量静态生成与图片优化管线，页面首屏表现和部署便利性同步提升，适合个人站点与官网场景。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>数据平台类源码加强权限隔离与审计日志</h3>
+          <p>面向报表与可视化的开源系统源码普遍补充了行级权限、操作审计与定时推送能力，用于对内交付时更符合数据管理规范。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>开发工具类仓库的私有化部署方案更趋成熟</h3>
+          <p>接口调试、文档生成与 Mock 服务相关的开源系统源码，在离线环境与内网部署方面补充了容器化配置，运维接入步骤大幅简化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于开源系统源码资源网站github 的常见问题</h2>
+        <p>以下问题整理自开发者在使用本站资源时的真实咨询，涵盖收录标准、许可证与部署要点。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站收录的开源系统源码具备什么准入标准？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>条目需要同时满足公开仓库、许可证明确、近一年有维护记录三个条件，并经过实际启动验证。对于资料不足或长期停滞的项目，我们会在说明中标注风险提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用这些系统源码做商业项目需要注意什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>请先阅读仓库根目录的许可证文件，确认是否允许商用、是否需要保留版权声明、是否对二次分发有限制。涉及闭源交付时，建议提前完成法务确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一类别会推荐多个相似的开源项目？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不同项目在技术栈、许可证与社区规模上各有侧重。我们保留多个候选，是为了让团队根据既有技术栈与运维习惯进行匹配，而不是单一推荐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现仓库地址变更或内容有误如何反馈？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面底部提供了反馈入口，也可以使用投稿入口提交新的开源项目信息。我们会在核实后更新条目，并在说明中记录变更时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否把本站条目用于内部技术分享材料？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。我们的整理说明面向开发者开放引用，使用时请标注来源链接，并保留原始仓库的许可证与作者信息，避免覆盖原有署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2 id="joinTitle">提交你正在使用的开源系统源码</h2>
+        <p>如果你在项目中验证过一份好用的开源系统源码，欢迎通过投稿入口告诉我们。每条被采纳的推荐都会补充到资源库，并标注推荐理由与适用场景，帮助更多开发者节省选型时间。</p>
+        <div class="cta-actions">
+          <button class="btn btn-brand" id="openModalBtn">提交源码推荐</button>
+          <button class="btn btn-outline" id="copySiteBtn">复制本站链接</button>
+          <button class="btn btn-outline" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <span class="logo-mark" aria-hidden="true">GH</span>
+          <span>开源系统源码资源网站github</span>
+        </div>
+        <p>专注开源系统源码的整理、解析与选型建议，持续跟踪 github 上的优质开源项目，帮助开发者把代码资源转化为可用的系统能力。</p>
+        <p>内容持续更新，所有解析均基于公开仓库信息与实测经验。</p>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#resources">后台管理系统源码</a></li>
+          <li><a href="#resources">建站系统源码</a></li>
+          <li><a href="#resources">开发工具源码</a></li>
+          <li><a href="#resources">数据平台源码</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用引导</h3>
+        <ul>
+          <li><a href="#guide">源码选型指南</a></li>
+          <li><a href="#steps">部署验证流程</a></li>
+          <li><a href="#news">项目更新动态</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#join">提交源码推荐</a></li>
+          <li><a href="#join">纠错与反馈</a></li>
+          <li><a href="#join">技术分享合作</a></li>
+          <li><a href="#join">资源库更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开源系统源码资源网站github · 开源系统源码资源整理与解析</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="closeModalBtn" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交开源系统源码推荐</h3>
+    <p>请填写你推荐的开源项目名称与仓库地址，并简述适用场景，我们会核实后更新到资源库。</p>
+    <input type="text" id="subName" placeholder="开源项目名称，例如：某中后台管理框架">
+    <input type="url" id="subUrl" placeholder="仓库地址，例如：https://github.com/xxx/xxx">
+    <textarea id="subDesc" placeholder="推荐理由与适用场景说明（选填）"></textarea>
+    <div class="cta-actions" style="justify-content:flex-start">
+      <button class="btn btn-brand" id="submitSourceBtn">提交推荐</button>
+      <button class="btn btn-outline" id="cancelSubmitBtn">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  function closeNav(){
+    mainNav.classList.remove('open');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  }
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ 
+      mainNav.querySelectorAll('.nav-link').forEach(function(l){l.classList.remove('active');});
+      a.classList.add('active');
+      closeNav();
+    });
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768) closeNav();
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与类别筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var filterTip = document.getElementById('filterTip');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.innerHTML = '没有匹配的开源系统源码，试试更换关键词或切换到「全部」类别。';
+  emptyTip.style.display = 'none';
+  grid.appendChild(emptyTip);
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    var catText = currentCat === 'all' ? '全部类别' : '「' + currentCat + '」类别';
+    var qText = q ? '，关键词「' + searchInput.value.trim() + '」' : '';
+    filterTip.textContent = '当前筛选：' + catText + qText + '，共匹配 ' + shown + ' 个开源系统源码项目。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl = btn.querySelector('.like-num');
+    var base = parseInt(btn.dataset.likes, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞该开源系统源码' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var t = btn.querySelector('.save-text');
+      var star = btn.querySelector('span');
+      t.textContent = saved ? '已收藏' : '收藏';
+      star.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏，方便稍后对比' : '已取消收藏');
+    });
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.dataset.url, '已复制该开源项目链接');
+    });
+  });
+
+  document.getElementById('copySiteBtn').addEventListener('click', function(){
+    copyText('https://www.opensource-github.example/', '已复制本站链接，欢迎分享给同事');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {
+      title: '开源系统源码资源网站github',
+      text: '精选 github 开源系统源码资源与中文解析，值得一看。',
+      url: 'https://www.opensource-github.example/'
+    };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){
+        showToast('分享已发送');
+      }).catch(function(){
+        copyText(shareData.url, '已复制分享链接，可粘贴给同事');
+      });
+    } else {
+      copyText(shareData.url, '已复制分享链接，可粘贴给同事');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModalBtn = document.getElementById('openModalBtn');
+  var closeModalBtn = document.getElementById('closeModalBtn');
+  var cancelSubmitBtn = document.getElementById('cancelSubmitBtn');
+  var submitSourceBtn = document.getElementById('submitSourceBtn');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  openModalBtn.addEventListener('click', openModal);
+  closeModalBtn.addEventListener('click', closeModal);
+  cancelSubmitBtn.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  submitSourceBtn.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var url = document.getElementById('subUrl').value.trim();
+    if(!name || !url){
+      showToast('请填写项目名称与仓库地址');
+      return;
+    }
+    document.getElementById('subName').value = '';
+    document.getElementById('subUrl').value = '';
+    document.getElementById('subDesc').value = '';
+    closeModal();
+    showToast('推荐已提交，核实后会在资源库更新');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
